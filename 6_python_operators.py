@@ -67,3 +67,18 @@ print("num 3 equals num4", num3 == num4)
 print("num3 != num4", num3 != num4)
 print("num3 >= num4", num3 >= num4)
 print("num3 <= num4", num3 <= num4)
+
+# Logical Operators
+"""
+Logical operators are the and, or and not.
+and - True if both operands are true.
+or - True if either of the operands is true.
+not - True if operand is False (complements operand).
+The code below shows some exmamples to work with.
+"""
+
+op1 = True
+op2 = False
+print("op1 and op2 is ", op1 and op2)
+print("op1 or op2 is ", op1 or op2)
+print("not op1 is", not op1)
