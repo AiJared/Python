@@ -97,3 +97,25 @@ use them:
 >> is Bitwise right shift, bt1>>2 = 2 (0000 0010)
 << is Bitwise left shift, bt1<<2 = 42 (0010 1000)
 """
+
+# Assignment Operators
+"""
+Assignment operators are used in Python to assign values to variables. If we were to say
+x = 10, = is an assignment operator that assings the value 10 in the right to the variable
+x in the left. There are more other compound assignment operators such as x += 5 that adds
+the value in the right to the variable and later assigns the same, it is the same as 
+x = x + 5. Below are more assignment operators as we use them in Python:
+=, x = 5, equivalent to x = 5.
++=, x += 5, equivalent to x = x + 5.
+-=, x -= 5, equivalent to x = x - 5.
+*=, x *= 5, equivalent to x = x * 5.
+/=, x /= 5, equivalent to x = x / 5.
+%=, x %= 5, equivalrnt to x = x % 5.
+//=, x //= 5, equivalent to x = x // 5.
+**=, x ** 5, equivalent to x = x ** 5.
+&=, x &= 5, equivalent to x = x & 5.
+|=, x |= 5, equivalent to x = x | 5.
+^=, x ^= 5, equivalent to x = x ^ 5.
+>>=, x >>= 5, equivalent to x = x >> 5.
+<<=, x <<=5, equivalent to x = x << 5. 
+"""
