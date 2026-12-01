@@ -119,3 +119,51 @@ x = x + 5. Below are more assignment operators as we use them in Python:
 >>=, x >>= 5, equivalent to x = x >> 5.
 <<=, x <<=5, equivalent to x = x << 5. 
 """
+
+# Special Operators
+"""
+There are a few more special types of operators offered by Python like identity operator and
+membership operator as shown below with examples.
+"""
+
+# Identity Operators
+"""
+is and is not are Python's identity operators, they are used to check if two values (or variables)
+are located in the same part of the memory. You should note that two variables that are
+equal does not imply that they are identical.
+is, True if the operands are identical (i.e. refer to the same object), for example x is True.
+is not, True if the operands are not identical (i.e. the do not refer to the same object), for
+example x is not True. Checkout the example below.
+"""
+
+x1 = 5
+y1 = 5
+x2 = "Hello"
+y2 = "Hello"
+x3 = [1,2,3]
+y3 = [1,2,3]
+print(x1 is not y1)
+print(x2 is y2)
+print(x3 is y3)
+
+"""
+Now we can see that x1 and y1 are integers of the same value hence equal and identical. The
+same is true for x2 and y2 since they are strings of the same value and identical. However,
+x3 and y3 are not identical even though they are lists of the same values. The reason is that
+since lists are mutable, the interpreter puts each in it's own memory location.
+"""
+
+# Membership Operators
+"""
+in and not in are membership operators. They are used to test if values are in a given sequence of
+values (string, list, tuple, set and dictionary). In a dictionary, they only check if key is member
+and not the value. Check out the example below.
+"""
+
+st = "Hello world"
+dct = {1: "Hello", 2: "world"}
+
+print("H" in st)
+print("Hello" not in st)
+print(1 in dct)
+print("a" in dct)
