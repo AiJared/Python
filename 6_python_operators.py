@@ -82,3 +82,18 @@ op2 = False
 print("op1 and op2 is ", op1 and op2)
 print("op1 or op2 is ", op1 or op2)
 print("not op1 is", not op1)
+
+# Bitwise Operators
+"""
+Bitwise operators act on operands as if they were a string of binary digits. They
+work bit by bit which technically is where the name come from. For example 2 is 10
+in binary and 7 is 111.
+Let bt1 = 10 (0000 1010 in binary) and bt2 = 4 (0000 0100 in binary), here is how we would
+use them:
+& is Bitwise AND, bt1 & bt2 = 0 (0000 0000)
+| is Bitwiae OR, bt1 | bt2 = 14 (0000 1110)
+~ is Bitwise NOT, ~bt1 = -11 (1111 0101)
+^ is Bitwise XOR, bt1^bt2 = 14 (0000 1110)
+>> is Bitwise right shift, bt1>>2 = 2 (0000 0010)
+<< is Bitwise left shift, bt1<<2 = 42 (0010 1000)
+"""
