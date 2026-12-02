@@ -78,3 +78,27 @@ elif num == 0:
 	print("This is a zero.")
 else:
 	print("This is a negative number.")
+
+# Python Nested if statements
+"""
+It is possible to have if...elif...else statements inside another if...elif...else statement.
+In computer programming we call this nesting. The different levels of nesting are shown by
+the indentation. This can be confusing so it if possible to avoid them altogether it would
+be a good idea. Let us try to do the program above in a nested form and see how it looks
+like.
+"""
+
+num = float(input("Please enter any number: "))
+if num >= 0:
+	if num == 0:
+		print("The number is Zero.")
+	else:
+		print("The number is positive.")
+else:
+	print("The number is negative.")
+
+"""
+Something strange happens here, we start by checking the inner expression as we move out.
+If the inner expression is True, it will be executed, if not the next outermost is checkec
+and so forth. Notice the very last else, it is executed if all the expressions are False.
+"""
