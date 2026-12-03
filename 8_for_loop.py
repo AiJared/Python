@@ -57,3 +57,24 @@ genre = ["pop", "classic", "jazz"]
 # Iterate over the list using indexing
 for i in range(len(genre)):
 	print("I like ", genre[i])
+
+# For loop with else
+"""
+A for loop can have an optional else block. The else part is executed if the items executed in the
+sequence exhaust. A break statement can be used to stop the for loop and in such a case, the else
+part is ignored. Here is a program to demonstrate this better.
+"""
+# Using the else block in a for loop
+# List of digits
+list_of_digits = [0,1,2,3,4,5,6]
+
+# take input from the user
+input_digit = int(input("Enter a digit: "))
+
+# search the input digit in our list
+for i in list_of_digits:
+	if input_digit == i:
+		print("Digit is in the list.")
+		break
+else:
+	print("Digit not found in the list.")
